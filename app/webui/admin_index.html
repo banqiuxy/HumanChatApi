@@ -87,11 +87,10 @@ a{color:var(--acc);text-decoration:none}
 <footer>HumanChatApi V1.0 Final · 会话持久保存在内存中，只有手动关闭或重启服务才消失 · 端口 1234</footer>
 
 <script>
-// 切换 人工回复 / 自动回复 模式
 var btnMode = document.getElementById('btnMode');
 if(btnMode){
   btnMode.addEventListener('click', function(){
-    var currentMode = btnMode.getAttribute('data-mode'); // manual / auto
+    var currentMode = btnMode.getAttribute('data-mode');
     var nextMode = (currentMode === 'manual') ? 'auto' : 'manual';
     btnMode.disabled = true;
     var xhr = new XMLHttpRequest();
@@ -116,7 +115,6 @@ if(btnMode){
   });
 }
 
-// 前端自动刷新（页面主体由后端渲染，此处仅定时整页刷新）
 setTimeout(function(){ location.reload(); }, 5000);
 </script>
 </body>

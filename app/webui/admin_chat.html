@@ -46,10 +46,8 @@ button{padding:12px 26px;border:none;border-radius:12px;font-size:15px;font-weig
 .msg.folded.clickable:hover{border-color:var(--acc);transform:translateY(-1px)}
 .msg.folded .fold-hint{font-size:13px;color:var(--muted);flex:1;min-width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .msg.folded .fold-arrow{font-size:12px;color:var(--acc);white-space:nowrap}
-/* 提示词和上下文合并折叠按钮 */
 .ctx-folded{background:rgba(79,140,255,.08);border:1px dashed rgba(79,140,255,.4);border-radius:14px;padding:16px 20px;margin-bottom:14px;text-align:center;font-size:15px;color:var(--acc);cursor:pointer;transition:.15s}
 .ctx-folded:hover{background:rgba(79,140,255,.15);transform:translateY(-1px)}
-/* 底部固定操作栏 */
 .bottom-bar{position:fixed;bottom:0;left:0;right:0;background:rgba(15,17,21,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:12px 24px;z-index:10;display:flex;flex-direction:column;gap:10px}
 .bottom-bar .reply{margin-top:0;border:none;padding:0;background:transparent}
 .bottom-bar .reply h3{display:none}
@@ -71,7 +69,6 @@ body{padding-bottom:180px}
   __HISTORY__
 </div>
 
-<!-- 底部固定操作栏：回复输入 + 关闭会话，不受长上下文影响 -->
 <div class="bottom-bar">
   __REPLY_FORM__
   <div class="bottom-actions">
